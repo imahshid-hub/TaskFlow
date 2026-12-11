@@ -26,15 +26,6 @@ TaskFlow is a dashboard UI designed to help teams manage projects, organize task
 - Media Queries
 - CSS Variables
 
-## Project Structure
-
-TaskFlow/
-├── index.html
-├── css/
-│   └── style.css
-├── images/
-│   └── profile.jpg
-└── README.md
 
 ## Getting Started
 
