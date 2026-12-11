@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TaskFlow - Manage your projects and tasks efficiently.">
+
+    <title>TaskFlow | Project Management Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">T</span>
+                <span>TaskFlow</span>
+            </a>
+
+            <div class="sidebar-section">
+
+                <p class="sidebar-title">MENU</p>
+
+                <nav class="navigation">
+
+                    <a href="#" class="nav-link active">
+                        <span class="nav-icon">▦</span>
+                        Dashboard
+                    </a>
+
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">✓</span>
+                        My Tasks
+                    </a>
+
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">▤</span>
+                        Projects
+                    </a>
+
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">▦</span>
+                        Calendar
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <div class="sidebar-section">
+
+                <p class="sidebar-title">GENERAL</p>
+
+                <nav class="navigation">
+
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">⚙</span>
+                        Settings
+                    </a>
+
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">?</span>
+                        Help Center
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <div class="sidebar-bottom">
+
+                <div class="profile">
+                    <img src="images/profile.jpg" alt="Mahshid profile picture">
+
+                    <div class="profile-info">
+                        <h4>Mahshid</h4>
+                        <p>Admin</p>
+                    </div>
+
+                    <span class="profile-menu">⋯</span>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <!-- Header -->
+
+            <header class="header">
+
+                <div class="header-left">
+                    <h1>Dashboard</h1>
+                    <p>Welcome back, Mahshid! Here's your overview.</p>
+                </div>
+
+                <div class="header-right">
+
+                    <label class="search-box">
+                        <span>⌕</span>
+                        <input type="search" placeholder="Search anything...">
+                    </label>
+
+                    <button class="notification-btn" aria-label="Notifications">
+                        ♧
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <button class="create-btn">
+                        <span>+</span>
+                        Create New Task
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <!-- Statistics -->
+
+            <section class="stats-section">
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Total Projects</span>
+                        <span class="stat-icon purple">▤</span>
+                    </div>
+
+                    <h2>12</h2>
+
+                    <p class="stat-description">
+                        <span class="positive">↑ 12%</span>
+                        compared to last month
+                    </p>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Completed Tasks</span>
+                        <span class="stat-icon green">✓</span>
+                    </div>
+
+                    <h2>48</h2>
+
+                    <p class="stat-description">
+                        <span class="positive">↑ 8%</span>
+                        compared to last month
+                    </p>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Pending Tasks</span>
+                        <span class="stat-icon orange">◷</span>
+                    </div>
+
+                    <h2>16</h2>
+
+                    <p class="stat-description">
+                        <span class="negative">↓ 4%</span>
+                        compared to last month
+                    </p>
+
+                </article>
+
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Team Members</span>
+                        <span class="stat-icon blue">♙</span>
+                    </div>
+
+                    <h2>8</h2>
+
+                    <p class="stat-description">
+                        Working on your projects
+                    </p>
+
+                </article>
+
+            </section>
+
+
+            <!-- Task Board -->
+
+            <section class="task-section">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>My Tasks</h2>
+                        <p>Manage and track your daily tasks.</p>
+                    </div>
+
+                    <a href="#" class="view-all">View All →</a>
+
+                </div>
+
+
+                <div class="task-board">
+
+
+                    <!-- To Do -->
+
+                    <div class="task-column">
+
+                        <div class="column-header">
+                            <h3>To Do</h3>
+                            <span class="task-count">2</span>
+                        </div>
+
+
+                        <article class="task-card">
+
+                            <div class="task-card-top">
+                                <span class="category design">Design</span>
+                                <button class="more-btn" aria-label="More options">⋯</button>
+                            </div>
+
+                            <h4>Design Homepage</h4>
+
+                            <p>
+                                Create a modern and responsive homepage
+                                for the new website.
+                            </p>
+
+                            <div class="task-footer">
+                                <span class="priority high">● High</span>
+                                <span class="task-date">Dec 12</span>
+                            </div>
+
+                        </article>
+
+
+                        <article class="task-card">
+
+                            <div class="task-card-top">
+                                <span class="category development">Development</span>
+                                <button class="more-btn" aria-label="More options">⋯</button>
+                            </div>
+
+                            <h4>Setup Project Structure</h4>
+
+                            <p>
+                                Organize files and create the
+                                initial project architecture.
+                            </p>
+
+                            <div class="task-footer">
+                                <span class="priority medium">● Medium</span>
+                                <span class="task-date">Dec 14</span>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- In Progress -->
+
+                    <div class="task-column">
+
+                        <div class="column-header">
+                            <h3>In Progress</h3>
+                            <span class="task-count">2</span>
+                        </div>
+
+
+                        <article class="task-card">
+
+                            <div class="task-card-top">
+                                <span class="category development">Development</span>
+                                <button class="more-btn" aria-label="More options">⋯</button>
+                            </div>
+
+                            <h4>Build Dashboard</h4>
+
+                            <p>
+                                Implement the main dashboard
+                                layout using HTML and CSS.
+                            </p>
+
+                            <div class="task-footer">
+                                <span class="priority high">● High</span>
+                                <span class="task-date">Dec 15</span>
+                            </div>
+
+                        </article>
+
+
+                        <article class="task-card">
+
+                            <div class="task-card-top">
+                                <span class="category marketing">Marketing</span>
+                                <button class="more-btn" aria-label="More options">⋯</button>
+                            </div>
+
+                            <h4>Prepare Content</h4>
+
+                            <p>
+                                Write content for the
+                                landing page sections.
+                            </p>
+
+                            <div class="task-footer">
+                                <span class="priority low">● Low</span>
+                                <span class="task-date">Dec 17</span>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- Completed -->
+
+                    <div class="task-column">
+
+                        <div class="column-header">
+                            <h3>Completed</h3>
+                            <span class="task-count">2</span>
+                        </div>
+
+
+                        <article class="task-card">
+
+                            <div class="task-card-top">
+                                <span class="category design">Design</span>
+                                <button class="more-btn" aria-label="More options">⋯</button>
+                            </div>
+
+                            <h4>Research Competitors</h4>
+
+                            <p>
+                                Analyze competitor websites
+                                and collect design references.
+                            </p>
+
+                            <div class="task-footer">
+                                <span class="priority medium">● Medium</span>
+                                <span class="task-date">Dec 08</span>
+                            </div>
+
+                        </article>
+
+
+                        <article class="task-card">
+
+                            <div class="task-card-top">
+                                <span class="category development">Development</span>
+                                <button class="more-btn" aria-label="More options">⋯</button>
+                            </div>
+
+                            <h4>Create Wireframes</h4>
+
+                            <p>
+                                Prepare the initial
+                                wireframes for the project.
+                            </p>
+
+                            <div class="task-footer">
+                                <span class="priority low">● Low</span>
+                                <span class="task-date">Dec 09</span>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Bottom Section -->
+
+            <section class="bottom-section">
+
+
+                <!-- Recent Activity -->
+
+                <div class="activity-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Recent Activity</h2>
+                            <p>Latest updates from your team.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="activity-list">
+
+                        <article class="activity-item">
+
+                            <div class="activity-avatar avatar-purple">S</div>
+
+                            <div class="activity-content">
+                                <p><strong>Sarah</strong> completed Homepage Design.</p>
+                                <span>10 minutes ago</span>
+                            </div>
+
+                        </article>
+
+
+                        <article class="activity-item">
+
+                            <div class="activity-avatar avatar-blue">A</div>
+
+                            <div class="activity-content">
+                                <p><strong>Alex</strong> created a new task.</p>
+                                <span>1 hour ago</span>
+                            </div>
+
+                        </article>
+
+
+                        <article class="activity-item">
+
+                            <div class="activity-avatar avatar-orange">E</div>
+
+                            <div class="activity-content">
+                                <p><strong>Emma</strong> updated Project Documentation.</p>
+                                <span>3 hours ago</span>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project Progress -->
+
+                <div class="progress-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Project Progress</h2>
+                            <p>Current project status.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-info">
+                            <span>Website Redesign</span>
+                            <strong>75%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <span class="progress-purple"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-info">
+                            <span>Mobile Application</span>
+                            <strong>45%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <span class="progress-blue"></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-info">
+                            <span>Marketing Campaign</span>
+                            <strong>90%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <span class="progress-green"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <footer class="footer">
+                <p>© 2026 TaskFlow. All rights reserved.</p>
+                <p>Made with care for productive teams.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
